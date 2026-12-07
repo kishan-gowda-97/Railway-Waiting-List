@@ -317,7 +317,7 @@ WL/2     1006   Arjun                  25
 | Name | USN | Role |
 |---|---|---|
 | **Kishan Gowda M** | 1DS25AI048 | Struct design, Confirmed Linked List module (`confirmed_list.c`), Search and Testing |
-| **K Varun Kumar** |  1DS25Ai042 | Waiting List Queue module (`waiting_queue.c`), Auto-Promotion logic, Menu and Input Validation|
+| **K Varun Kumar** |  1DS25AI042 | Waiting List Queue module (`waiting_queue.c`), Auto-Promotion logic, Menu and Input Validation|
 
 Both members have commits in this repository's history and can explain every line of every file.
 
